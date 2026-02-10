@@ -1,0 +1,4 @@
+project_id = "kwlmvpjkctlqzquxrjkr"
+
+[functions.sigmapay-webhook]
+verify_jwt = false
